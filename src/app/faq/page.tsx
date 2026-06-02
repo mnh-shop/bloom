@@ -6,11 +6,11 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   { q: "How long does shipping take?", a: "US orders: 3-5 business days. Latin America: 7-14 business days. Orders over $50 ship free." },
   { q: "Do you ship to Colombia?", a: "Yes! We ship to all of Colombia via certified carriers. Delivery typically takes 7-10 business days. We accept PSE and Nequi payments through Wompi." },
-  { q: "What payment methods do you accept?", a: "We accept credit/debit cards (via Stripe), Wompi (PSE, Nequi for Colombia), and cryptocurrency (BTC, ETH, USDC, USDT, SOL via NOWPayments)." },
-  { q: "What is your return policy?", a: "30-day money-back guarantee. If you are not satisfied, contact us for a full refund. Return shipping is free for defective products." },
-  { q: "Are your products authentic?", a: "100%. We source directly from certified manufacturers. Every product comes with quality guarantee." },
-  { q: "How do I use the headband tool?", a: "Apply your favorite serum, then gently scrape the headband from center outward and downward on the neck. Use light pressure. Clean after each use. Tutorial videos included with every order." },
-  { q: "Can I pay with crypto?", a: "Yes! We accept Bitcoin, Ethereum, USDC, USDT, Solana, and 100+ other cryptocurrencies through NOWPayments." },
+  { q: "What payment methods do you accept?", a: "We accept credit/debit cards (via Stripe), Wompi (PSE, Nequi for Colombia), and cryptocurrency (BTC, ETH, USDC, USDT, SOL)." },
+  { q: "What is your return policy?", a: "30-day money-back guarantee. If you're not satisfied, contact us for a full refund. Items must be unused and in original packaging." },
+  { q: "Are your products authentic?", a: "100%. We source directly from trusted manufacturers. Every product comes with our quality guarantee." },
+  { q: "How do I care for my jewelry?", a: "Keep your pieces dry and store them in the included pouch. Avoid contact with lotions, perfumes, and water. Wipe with a soft cloth after each wear to keep them sparkling." },
+  { q: "Can I pay with crypto?", a: "Yes! We accept Bitcoin, Ethereum, USDC, USDT, Solana, and 100+ other cryptocurrencies." },
 ];
 
 export default function FAQPage() {

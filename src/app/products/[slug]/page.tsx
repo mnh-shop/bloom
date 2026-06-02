@@ -47,7 +47,7 @@ export default async function ProductPage({ params }: Props) {
             <h4 className="font-semibold text-sm text-bloom-charcoal">Benefits</h4>
             {product.benefits.map((b) => (
               <div key={b} className="flex items-center gap-2 text-sm text-bloom-muted">
-                <span className="text-bloom-pink">OK</span> {b}
+                <span className="w-1.5 h-1.5 rounded-full bg-bloom-accent" /> {b}
               </div>
             ))}
           </div>

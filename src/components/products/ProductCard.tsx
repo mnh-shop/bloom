@@ -5,8 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ShoppingBag } from "lucide-react";
 import { Badge } from "@/components/ui/Input";
-import { cn } from "@/lib/utils";
-import { products, type Product } from "@/data/products";
+import type { Product } from "@/data/products";
 import { useCartStore } from "@/lib/store";
 
 interface ProductCardProps {

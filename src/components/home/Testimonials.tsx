@@ -3,25 +3,25 @@ import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Carlos M.",
-    location: "Bogotá, Colombia",
-    text: "The headband tool is insane. My jawline looks more defined after just 2 weeks. Actually worth every penny.",
+    name: "Sofia R.",
+    location: "Bogota, Colombia",
+    text: "I bought the pearl hair clip set and they're even prettier in person. So elegant and they actually hold my thick hair!",
     rating: 5,
-    initials: "CM",
+    initials: "SR",
   },
   {
-    name: "Jake R.",
+    name: "Emma L.",
     location: "Miami, FL",
-    text: "I was skeptical about men's accessories but this starter kit changed my mind. Simple routine, great results.",
+    text: "The layered necklace set is my everyday staple. I get compliments every single time I wear it. Great quality for the price.",
     rating: 5,
-    initials: "JR",
+    initials: "EL",
   },
   {
-    name: "Andrés P.",
-    location: "Medellín, Colombia",
-    text: "Fast shipping to Colombia and the quality is top-notch. The jewelry cream is legit — my skin is smoother already.",
+    name: "Valentina P.",
+    location: "Medellin, Colombia",
+    text: "Fast shipping and everything arrived beautifully packaged. The scrunchies are SO soft — my hair thanks me. Already ordering more!",
     rating: 5,
-    initials: "AP",
+    initials: "VP",
   },
 ];
 
@@ -31,7 +31,7 @@ export function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-bloom-charcoal">What Our Customers Say</h2>
-          <p className="text-bloom-muted mt-2">Real results from real people</p>
+          <p className="text-bloom-muted mt-2">Real reviews from real babes</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -42,7 +42,7 @@ export function Testimonials() {
                   <Star key={i} className="w-4 h-4 fill-bloom-pink text-bloom-pink" />
                 ))}
               </div>
-              <p className="text-bloom-charcoal leading-relaxed mb-4">"{t.text}"</p>
+              <p className="text-bloom-charcoal leading-relaxed mb-4">&ldquo;{t.text}&rdquo;</p>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-bloom-pink/10 flex items-center justify-center text-sm font-bold text-bloom-pink">
                   {t.initials}

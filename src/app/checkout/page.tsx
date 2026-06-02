@@ -5,7 +5,8 @@ import { useCartStore } from "@/lib/store";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
 import Image from "next/image";
-import { Lock, CreditCard } from "lucide-react";
+import Link from "next/link";
+import { Lock, CheckCircle } from "lucide-react";
 
 export default function CheckoutPage() {
   const { items, total, clearCart } = useCartStore();
@@ -18,7 +19,7 @@ export default function CheckoutPage() {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
         <h1 className="text-2xl font-bold text-bloom-charcoal mb-4">Your cart is empty</h1>
-        <a href="/products"><Button>Browse Products</Button></a>
+        <Link href="/products"><Button>Browse Products</Button></Link>
       </div>
     );
   }
@@ -26,10 +27,12 @@ export default function CheckoutPage() {
   if (step === "success") {
     return (
       <div className="max-w-2xl mx-auto px-4 py-20 text-center">
-        <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-6 text-3xl">OK</div>
+        <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-6">
+          <CheckCircle className="w-10 h-10 text-green-600" />
+        </div>
         <h1 className="text-2xl font-bold text-bloom-charcoal mb-4">Order Confirmed!</h1>
         <p className="text-bloom-muted mb-8">Thank you for your order. You will receive a confirmation email shortly.</p>
-        <a href="/products"><Button>Continue Shopping</Button></a>
+        <Link href="/products"><Button>Continue Shopping</Button></Link>
       </div>
     );
   }
@@ -61,12 +64,12 @@ export default function CheckoutPage() {
             <div className="space-y-6">
               <h2 className="text-xl font-semibold text-bloom-charcoal">Payment Method</h2>
               <div className="space-y-3">
-                {[
-                  { id: "stripe", label: "Credit / Debit Card (Stripe)", desc: "Visa, Mastercard, Amex" },
-                  { id: "wompi", label: "Wompi (Colombia)", desc: "PSE, Nequi, local cards" },
-                  { id: "crypto", label: "Cryptocurrency", desc: "BTC, ETH, USDC, USDT, SOL" },
-                ].map((m) => (
-                  <button key={m.id} onClick={() => setPaymentMethod(m.id as any)}
+                {([
+                  { id: "stripe" as const, label: "Credit / Debit Card (Stripe)", desc: "Visa, Mastercard, Amex" },
+                  { id: "wompi" as const, label: "Wompi (Colombia)", desc: "PSE, Nequi, local cards" },
+                  { id: "crypto" as const, label: "Cryptocurrency", desc: "BTC, ETH, USDC, USDT, SOL" },
+                ]).map((m) => (
+                  <button key={m.id} onClick={() => setPaymentMethod(m.id)}
                     className={`w-full text-left p-4 rounded-xl border-2 transition-all cursor-pointer ${
                       paymentMethod === m.id ? "border-bloom-gold bg-bloom-gold/5" : "border-bloom-border hover:border-bloom-pink/30"
                     }`}>

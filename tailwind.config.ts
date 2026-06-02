@@ -12,6 +12,8 @@ const config: Config = {
       colors: {
         bloom: {
           gold: "#F8C9D4",
+          pink: "#D47A9E",
+          card: "#FFF7F5",
           charcoal: "#5D4E6D",
           cream: "#FFF8F0",
           accent: "#E0BBE4",

@@ -23,7 +23,7 @@ export default function ContactPage() {
           <Input label="Subject" placeholder="How can we help?" />
           <div className="space-y-1.5">
             <label className="block text-sm font-medium text-bloom-charcoal">Message</label>
-            <textarea rows={5} className="w-full px-4 py-3 rounded-xl border border-bloom-border bg-bloom-card text-bloom-charcoal placeholder:text-bloom-muted focus:outline-none focus:ring-2 focus:ring-bloom-gold/50" placeholder="Tell us more..." />
+            <textarea rows={5} className="w-full px-4 py-3 rounded-xl border border-bloom-border bg-bloom-card text-bloom-charcoal placeholder:text-bloom-muted focus:outline-none focus:ring-2 focus:ring-bloom-pink/50" placeholder="Tell us more..." />
           </div>
           <Button size="lg">Send Message</Button>
         </form>

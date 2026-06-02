@@ -1,19 +1,19 @@
 
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { CartSidebar } from "@/components/cart/CartSidebar";
 
-const inter = Inter({ subsets: ["latin"], display: "swap" });
+const playfair = Playfair_Display({ subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: "BLOOM - Premium Fashion Accessories & Tools",
-  description: "Premium headbands, jewelry, accessories creams, and accessories tools for men. Real results, no BS. Free shipping over $50.",
+  title: "BLOOM — Trendy Hair Accessories & Jewelry",
+  description: "Cute hair accessories, jewelry, and headbands for every style. Pastel scrunchies, pearl clips, gold hoops, and more. Free shipping over $50.",
   openGraph: {
-    title: "BLOOM - Premium Fashion Accessories & Tools",
-    description: "Premium headbands, jewelry, accessories creams, and accessories tools for men.",
+    title: "BLOOM — Trendy Hair Accessories & Jewelry",
+    description: "Cute hair accessories, jewelry, and headbands for every style. Free shipping over $50.",
     type: "website",
   },
 };
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body className={playfair.className}>
         <Header />
         <main className="min-h-screen">{children}</main>
         <Footer />

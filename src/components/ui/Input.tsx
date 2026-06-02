@@ -16,7 +16,7 @@ export function Input({ label, error, className, id, ...props }: InputProps) {
       <input
         id={id}
         className={cn(
-          "w-full px-4 py-3 rounded-xl border border-bloom-border bg-bloom-card text-bloom-charcoal placeholder:text-bloom-muted focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-bloom-gold transition-all duration-200",
+          "w-full px-4 py-3 rounded-xl border border-bloom-border bg-bloom-card text-bloom-charcoal placeholder:text-bloom-muted focus:outline-none focus:ring-2 focus:ring-bloom-pink/50 focus:border-bloom-pink transition-all duration-200",
           error && "border-red-500 focus:ring-red-500/50",
           className
         )}
